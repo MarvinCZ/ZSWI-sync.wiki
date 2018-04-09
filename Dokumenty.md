@@ -4,7 +4,7 @@
 [0.1 - odt](files/dsp.odt "DSP")
 ## Gantt
 [xlsx](files/gantt_zswi.xlsx "GANTT")
-## Analíza bezpečnosti
+## Analýza bezpečnosti
 [odt](files/bezpecnost.odt "bezpecnost")
 
 [pdf](files/bezpoecnost.pdf "bezpecnost")
