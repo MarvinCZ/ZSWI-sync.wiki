@@ -9,8 +9,3 @@
 [odt](files/bezpecnost.odt "bezpecnost")
 
 [pdf](files/bezpecnost.pdf "bezpecnost")
-
-## Analýza velkých dat
-[odt](files/Analýza velkých dat.odt "velká data")
-
-[pdf](files/Analýza velkých dat.pdf "velká data")
